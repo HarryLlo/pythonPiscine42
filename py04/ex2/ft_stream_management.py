@@ -48,6 +48,7 @@ def main() -> None:
             print(f"Data saved in file {dest!r}")
         except Exception as error:
             print("[STDERR] Error while saving file:", error, file=sys.stderr)
+            print("Data not saved.")
 
 
 if __name__ == "__main__":

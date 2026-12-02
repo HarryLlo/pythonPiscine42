@@ -1,0 +1,19 @@
+def main() -> None:
+    print("=== Cyber Archives Security ===")
+
+    print("Using 'secure_archive' to read from a nonexistent file:")
+    print(secure_archive("/not/existing/file"), '\n')
+
+    print("Using 'secure_archive' to read from an inaccessible file:")
+    print(secure_archive("private"), '\n')
+
+    print("Using 'secure_archive' to read from a regular file:")
+    content = secure_archive("regular")
+    print(content, '\n')
+
+    print("Using 'secure_archive' to write previous content to a new file:")
+    print(secure_archive("regular_copy", 10, content[1]),)
+
+
+if __name__ == "__main__":
+    main()
